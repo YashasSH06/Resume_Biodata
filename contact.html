@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Yashas S H">
+  <title>Contact | Yashas S H</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Home">
+        <span class="brand-mark">YS</span>
+        <span class="brand-text">Yashas S H</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="biodata.html" class="nav-link">Bio-data</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+        <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle dark mode" title="Switch Theme">
+          <span class="theme-icon" aria-hidden="true">&#9790;</span>
+          <span class="theme-label">Dark</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container">
+      <div class="page-banner">
+        <div>
+          <p class="eyebrow">Connect</p>
+          <h1>Contact Me</h1>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <section class="contact-card">
+          <h2>Send a Message</h2>
+          <p class="muted-text">
+            Feel free to reach out regarding projects, collaborations, or academic opportunities.
+          </p>
+
+          <form id="contactForm" novalidate>
+            <fieldset class="form-fieldset">
+              <legend class="sr-only">Contact Information</legend>
+
+              <div class="form-group">
+                <label for="senderName">Full Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="senderName" name="senderName" placeholder="Your name" required minlength="2">
+                <small class="error-msg" id="nameError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="senderEmail">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="senderEmail" name="senderEmail" placeholder="you@example.com" required>
+                <small class="error-msg" id="emailError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="inquirySubject">Subject</label>
+                <select id="inquirySubject" name="inquirySubject">
+                  <option value="Project Collaboration">Project Collaboration</option>
+                  <option value="Internship / Opportunity">Internship / Opportunity</option>
+                  <option value="General Inquiry">General Inquiry</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <div class="label-row">
+                  <label for="senderMessage">Message <span aria-hidden="true">*</span></label>
+                  <span id="charCounter" class="char-counter">0 / 400</span>
+                </div>
+                <textarea id="senderMessage" name="senderMessage" rows="5" maxlength="400" placeholder="Write your message here..." required></textarea>
+                <small class="error-msg" id="messageError"></small>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            </fieldset>
+          </form>
+
+          <div id="formSuccess" class="form-success" role="status" hidden>
+            <strong>Thank you, <span id="confirmName"></span>!</strong> Your message has been recorded. You can also reach me directly at <a href="mailto:yashassh7@gmail.com">yashassh7@gmail.com</a>.
+          </div>
+        </section>
+
+        <aside class="contact-sidebar">
+          <div class="info-box">
+            <h3>Direct Details</h3>
+            <dl class="contact-details">
+              <div>
+                <dt>Email</dt>
+                <dd><a href="mailto:yashassh7@gmail.com">yashassh7@gmail.com</a></dd>
+              </div>
+              <div>
+                <dt>Phone</dt>
+                <dd><a href="tel:7483978957">7483978957</a></dd>
+              </div>
+              <div>
+                <dt>Location</dt>
+                <dd>Bengaluru, Karnataka</dd>
+              </div>
+              <div>
+                <dt>GitHub</dt>
+                <dd><a href="https://github.com/YashasSH06" target="_blank" rel="noopener noreferrer">github.com/YashasSH06</a></dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="info-box">
+            <h3>About Me</h3>
+            <div class="accordion" id="faqAccordion">
+              <div class="accordion-item">
+                <button class="accordion-trigger" type="button" aria-expanded="true">
+                  <span>What am I currently studying?</span>
+                  <span class="acc-icon">&minus;</span>
+                </button>
+                <div class="accordion-panel" style="display: block;">
+                  <p>I am pursuing a BE in Computer Science &amp; Engineering (2024 &ndash; 2028) at Bangalore Institute of Technology.</p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <button class="accordion-trigger" type="button" aria-expanded="false">
+                  <span>What projects have I built?</span>
+                  <span class="acc-icon">+</span>
+                </button>
+                <div class="accordion-panel">
+                  <p>I have built the Queueless System and the Smart Digital Locker System, focusing on practical, user-friendly solutions.</p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <button class="accordion-trigger" type="button" aria-expanded="false">
+                  <span>Where can you see my Resume and Bio-data?</span>
+                  <span class="acc-icon">+</span>
+                </button>
+                <div class="accordion-panel">
+                  <p>You can view or print both from the <a href="resume.html">Resume</a> and <a href="biodata.html">Bio-data</a> pages.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Yashas S H. Bengaluru, Karnataka.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">&uarr;</button>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

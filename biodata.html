@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bio-data of Yashas S H">
+  <title>Bio-data | Yashas S H</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Home">
+        <span class="brand-mark">YS</span>
+        <span class="brand-text">Yashas S H</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="biodata.html" class="nav-link active">Bio-data</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle dark mode" title="Switch Theme">
+          <span class="theme-icon" aria-hidden="true">&#9790;</span>
+          <span class="theme-label">Dark</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container">
+      <div class="page-banner">
+        <div>
+          <p class="eyebrow">Personal Particulars</p>
+          <h1>Bio-data</h1>
+        </div>
+        <div class="banner-actions no-print">
+          <button id="toggleEditBioBtn" class="btn btn-secondary" type="button">Customize Fields</button>
+          <button id="resetBioBtn" class="btn btn-ghost" type="button" hidden>Reset Defaults</button>
+          <button id="printBioBtn" class="btn btn-primary" type="button">Print Bio-data</button>
+        </div>
+      </div>
+
+      <div id="bioEditBanner" class="edit-banner no-print" hidden>
+        <p><strong>Customize Mode Active:</strong> Click any highlighted field below to update your details.</p>
+      </div>
+
+      <article class="document-sheet biodata-sheet" id="biodataSheet">
+        <header class="biodata-header">
+          <div>
+            <h2>BIO-DATA</h2>
+            <p class="resume-subtitle">Yashas S H &mdash; Personal &amp; Academic Profile</p>
+          </div>
+
+        </header>
+
+        <section class="resume-section">
+          <h3>Personal Details</h3>
+          <div class="table-responsive">
+            <table class="biodata-table">
+              <tbody>
+                <tr>
+                  <th scope="row">Full Name</th>
+                  <td class="bio-editable" data-key="fullName">Yashas S H</td>
+                </tr>
+                <tr>
+                  <th scope="row">Phone Number</th>
+                  <td class="bio-editable" data-key="phone">7483978957</td>
+                </tr>
+                <tr>
+                  <th scope="row">Email Address</th>
+                  <td class="bio-editable" data-key="email">yashassh7@gmail.com</td>
+                </tr>
+                <tr>
+                  <th scope="row">Location</th>
+                  <td class="bio-editable" data-key="address">Bengaluru, Karnataka</td>
+                </tr>
+                <tr>
+                  <th scope="row">GitHub Profile</th>
+                  <td class="bio-editable" data-key="github">github.com/YashasSH06</td>
+                </tr>
+                <tr>
+                  <th scope="row">Date of Birth</th>
+                  <td class="bio-editable" data-key="dob">26-10-2006</td>
+                </tr>
+                <tr>
+                  <th scope="row">Gender</th>
+                  <td class="bio-editable" data-key="gender">Male</td>
+                </tr>
+                <tr>
+                  <th scope="row">Nationality</th>
+                  <td class="bio-editable" data-key="nationality">Indian</td>
+                </tr>
+                <tr>
+                  <th scope="row">Languages Known</th>
+                  <td class="bio-editable" data-key="languages">English,Kannada,Telugu</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="resume-section">
+          <h3>Academic Qualifications</h3>
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Institution</th>
+                  <th>Qualification</th>
+                  <th>Year</th>
+                  <th>Percentage / CGPA</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Bangalore Institute of Technology</td>
+                  <td>BE - CSE</td>
+                  <td>2024 &ndash; 2028</td>
+                  <td>8.96 CGPA</td>
+                </tr>
+                <tr>
+                  <td>RV PU College</td>
+                  <td>PCMCs</td>
+                  <td>2022 &ndash; 2024</td>
+                  <td>94.67%</td>
+                </tr>
+                <tr>
+                  <td>The Home School</td>
+                  <td>10th</td>
+                  <td>2022</td>
+                  <td>93.72%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="resume-section two-col-section">
+          <div>
+            <h3>Technical Areas</h3>
+            <ul class="clean-list">
+              <li>Programming: C, C++, Java, Python</li>
+              <li>Databases: MySQL, NoSQL</li>
+              <li>Web: HTML, CSS, JavaScript, React</li>
+              <li>Core: DBMS, Computer Networks, System Design</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Hobbies &amp; Interests</h3>
+            <ul class="clean-list">
+              <li>Coding</li>
+              <li>Playing games</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="resume-section declaration-box">
+          <h3>Declaration</h3>
+          <p>
+            I hereby declare that all the information furnished above is true, complete, and correct to the
+            best of my knowledge and belief.
+          </p>
+          <div class="signature-row">
+            <div>
+              <p><strong>Place:</strong> <span class="bio-editable" data-key="place">Bengaluru</span></p>
+              <p><strong>Date:</strong> <span id="bioDate"></span></p>
+            </div>
+            <div class="signature-block">
+              <p class="sig-script">Yashas S H</p>
+              <p class="sig-label">(Signature)</p>
+            </div>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Yashas S H. Bengaluru, Karnataka.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top no-print" type="button" aria-label="Back to top">&uarr;</button>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Resume of Yashas S H">
+  <title>Resume | Yashas S H</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Home">
+        <span class="brand-mark">YS</span>
+        <span class="brand-text">Yashas S H</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="resume.html" class="nav-link active">Resume</a></li>
+          <li><a href="biodata.html" class="nav-link">Bio-data</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle dark mode" title="Switch Theme">
+          <span class="theme-icon" aria-hidden="true">&#9790;</span>
+          <span class="theme-label">Dark</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container">
+      <div class="page-banner">
+        <div>
+          <p class="eyebrow">Curriculum Vitae</p>
+          <h1>Resume</h1>
+        </div>
+        <div class="banner-actions no-print">
+          <button id="printResumeBtn" class="btn btn-primary" type="button">Print / Save PDF</button>
+          <a href="biodata.html" class="btn btn-secondary">View Bio-data</a>
+        </div>
+      </div>
+
+      <article class="document-sheet" id="resumeSheet">
+        <header class="resume-header">
+          <div>
+            <h2>Yashas S H</h2>
+            <p class="resume-subtitle">BE - Computer Science &amp; Engineering Student</p>
+          </div>
+          <address class="resume-contact">
+            <span>Bengaluru, Karnataka</span>
+            <a href="mailto:yashassh7@gmail.com">yashassh7@gmail.com</a>
+            <a href="tel:7483978957">7483978957</a>
+            <a href="https://github.com/YashasSH06" target="_blank" rel="noopener noreferrer">github.com/YashasSH06</a>
+          </address>
+        </header>
+
+        <section class="resume-section">
+          <h3>Career Objective</h3>
+          <p>
+            To build a strong foundation in core computer science concepts and project development
+            while improving my technical skills and problem-solving abilities.
+          </p>
+        </section>
+
+        <section class="resume-section">
+          <h3>Academic Qualifications</h3>
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Institution</th>
+                  <th>Qualification</th>
+                  <th>Year</th>
+                  <th>Percentage / CGPA</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Bangalore Institute of Technology</strong></td>
+                  <td>BE - CSE</td>
+                  <td><time datetime="2024">2024</time> &ndash; <time datetime="2028">2028</time></td>
+                  <td>8.96 CGPA</td>
+                </tr>
+                <tr>
+                  <td><strong>RV PU College</strong></td>
+                  <td>PCMCs</td>
+                  <td><time datetime="2022">2022</time> &ndash; <time datetime="2024">2024</time></td>
+                  <td>94.67%</td>
+                </tr>
+                <tr>
+                  <td><strong>The Home School</strong></td>
+                  <td>10th</td>
+                  <td><time datetime="2022">2022</time></td>
+                  <td>93.72%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="resume-section">
+          <h3>Technical Skills</h3>
+          <div class="skill-groups">
+            <div class="skill-card">
+              <h4>Programming Languages</h4>
+              <div class="skill-tags">
+                <span class="skill-tag">C</span>
+                <span class="skill-tag">Java</span>
+              </div>
+            </div>
+            <div class="skill-card">
+              <h4>Database</h4>
+              <div class="skill-tags">
+                <span class="skill-tag">MySQL</span>
+              </div>
+            </div>
+            <div class="skill-card">
+              <h4>Web Technologies</h4>
+              <div class="skill-tags">
+                <span class="skill-tag">HTML</span>
+                <span class="skill-tag">CSS</span>
+                <span class="skill-tag">JavaScript</span>
+              </div>
+            </div>
+            <div class="skill-card">
+              <h4>Core Subjects</h4>
+              <div class="skill-tags">
+                <span class="skill-tag">DBMS</span>
+                <span class="skill-tag">Computer Networks</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="resume-section">
+          <h3>Projects</h3>
+          <div class="projects-list" id="projectsList">
+            <article class="project-card">
+              <div class="project-top">
+                <h4>Queueless System</h4>
+                <span class="tech-badge">Web Project</span>
+              </div>
+              <p>
+                Developed a simple website to reduce the need for people to physically stand in queues.
+                The system aims to improve convenience and save users&rsquo; time.
+              </p>
+              <button class="detail-toggle no-print" type="button" aria-expanded="false">View Highlights</button>
+              <div class="project-extra">
+                <ul>
+                  <li>Focused on minimizing physical waiting lines through a simple digital queue flow.</li>
+                  <li>Designed to improve user convenience and save time for everyday service visits.</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-top">
+                <h4>Smart Digital Locker System</h4>
+                <span class="tech-badge">System Project</span>
+              </div>
+              <p>
+                Built a smart digital locker system to securely store, organize, and manage digital
+                locker access with reliable tracking and user-friendly operation.
+              </p>
+              <button class="detail-toggle no-print" type="button" aria-expanded="false">View Highlights</button>
+              <div class="project-extra">
+                <ul>
+                  <li>Supports structured locker management and controlled access to stored records/items.</li>
+                  <li>Streamlines usage with clear status tracking and straightforward user workflows.</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="resume-section two-col-section">
+          <div>
+            <h3>Profiles</h3>
+            <ul class="clean-list">
+              <li>GitHub: <a href="https://github.com/YashasSH06" target="_blank" rel="noopener noreferrer">YashasSH06</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Hobbies</h3>
+            <ul class="clean-list">
+              <li>Coding</li>
+              <li>Playing games</li>
+            </ul>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Yashas S H. Bengaluru, Karnataka.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top no-print" type="button" aria-label="Back to top">&uarr;</button>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

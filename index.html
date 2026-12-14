@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yashas S H - Personal Website, Resume, and Bio-data">
+  <title>Yashas S H | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Home">
+        <span class="brand-mark">YS</span>
+        <span class="brand-text">Yashas S H</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="biodata.html" class="nav-link">Bio-data</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle dark mode" title="Switch Theme">
+          <span class="theme-icon" aria-hidden="true">&#9790;</span>
+          <span class="theme-label">Dark</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Computer Science &amp; Engineering Student</p>
+          <h1>Hi, I&rsquo;m Yashas S H.</h1>
+          <p class="lead">
+            To build a strong foundation in core computer science concepts and project development
+            while improving my technical skills and problem-solving abilities.
+          </p>
+          <div class="hero-actions">
+            <a href="resume.html" class="btn btn-primary">View Resume</a>
+            <a href="biodata.html" class="btn btn-secondary">View Bio-data</a>
+            <a href="contact.html" class="btn btn-ghost">Contact Me</a>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Profile Summary">
+          <div class="avatar-ring" aria-hidden="true">
+            <span>YS</span>
+          </div>
+          <h2>Yashas S H</h2>
+          <p class="profile-role">BE - CSE (2024 &ndash; 2028) &bull; Bangalore Institute of Technology</p>
+          <dl class="quick-meta">
+            <div>
+              <dt>Location</dt>
+              <dd>Bengaluru, Karnataka</dd>
+            </div>
+            <div>
+              <dt>Phone</dt>
+              <dd><a href="tel:7483978957">7483978957</a></dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:yashassh7@gmail.com">yashassh7@gmail.com</a></dd>
+            </div>
+            <div>
+              <dt>GitHub</dt>
+              <dd><a href="https://github.com/YashasSH06" target="_blank" rel="noopener noreferrer">YashasSH06</a></dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="highlights-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Overview</p>
+          <h2>Education, Skills &amp; Projects</h2>
+        </div>
+
+        <div class="cards-grid">
+          <article class="feature-card">
+            <span class="card-tag">01 / Academics</span>
+            <h3>Education</h3>
+            <p>
+              Pursuing BE in Computer Science &amp; Engineering at Bangalore Institute of Technology
+              (8.96 CGPA), following 94.67% in PCMCs at RV PU College and 93.72% in 10th at The Home School.
+            </p>
+            <a href="resume.html" class="text-link">See Academic Qualifications &rarr;</a>
+          </article>
+
+          <article class="feature-card">
+            <span class="card-tag">02 / Capabilities</span>
+            <h3>Technical Skills</h3>
+            <p>
+              Experienced with C, Java, Python, MySQL, HTML, CSS, JavaScript
+              along with core subjects in DBMS and Computer Networks.
+            </p>
+            <a href="resume.html" class="text-link">View Full Resume &rarr;</a>
+          </article>
+
+          <article class="feature-card">
+            <span class="card-tag">03 / Work &amp; Interests</span>
+            <h3>Projects &amp; Hobbies</h3>
+            <p>
+              Built the Queueless System and Smart Digital Locker System to solve everyday workflow
+              challenges. Outside academics, I enjoy coding and playing games.
+            </p>
+            <a href="biodata.html" class="text-link">View Bio-data &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-section">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <span class="stat-number">8.96</span>
+          <span class="stat-label">CGPA in BE - CSE</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">94.67%</span>
+          <span class="stat-label">PU Score (PCMCs)</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">2</span>
+          <span class="stat-label">Featured Projects</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Yashas S H. Bengaluru, Karnataka.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">&uarr;</button>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
